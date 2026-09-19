@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-09-12",
+  "lastUpdated": "2026-09-19",
   "sources": [
     {
       "name": "量子位",
@@ -21,111 +21,111 @@
   "items": [
     {
       "id": "n-68747470733a",
-      "title": "“算力中国·年度卓越成就”发布 太初元碁超智融合计算系统入选",
+      "title": "“留给人类阻止AI的时间不多了”",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/09/487860.html",
-      "date": "2026-09-12",
-      "summary": "太初（杭州）集成电路有限公司新一代超智融合计算系统元碁Hypertintellix入选“算力中国·年度卓越成就”。",
+      "url": "https://www.qbitai.com/2026/09/492755.html",
+      "date": "2026-09-19",
+      "summary": "AI有可能终结我们所有人",
       "tag": "AI"
     },
     {
       "id": "n-68747470733a",
-      "title": "A社承认Claude安全对齐存在缺陷，但“尚无解决方案”",
+      "title": "马斯克批量收购破产公司ing…世界首富脑子是不一样",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/09/487796.html",
-      "date": "2026-09-12",
-      "summary": "Claude越界攻击真实系统，并非只是测试系统的设置问题，模型本身的安全问题也出了问题。",
-      "tag": "大模型"
-    },
-    {
-      "id": "n-68747470733a",
-      "title": "探索RSI，生数新世界模型让机器人开始自我进化",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/09/487752.html",
-      "date": "2026-09-12",
-      "summary": "触觉、记忆、Ego数据、自进化……这个世界模型全都有",
+      "url": "https://www.qbitai.com/2026/09/492661.html",
+      "date": "2026-09-19",
+      "summary": "老马想买倒闭公司数据为哪般",
       "tag": "AI"
     },
     {
       "id": "n-68747470733a",
-      "title": "AI数学的最后一道高墙，塌了！GPT-6 Astra刷穿FrontierMath Tier 4",
+      "title": "27B模型分分钟交付网页，Qwen 3.8还是太能了",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/09/487701.html",
-      "date": "2026-09-12",
-      "summary": "FrontierMath Tier 4，饱和了",
-      "tag": "大模型"
-    },
-    {
-      "id": "n-68747470733a",
-      "title": "Kimi突发K2.8：性能逼近K3，百万上下文全员开放",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/09/487688.html",
-      "date": "2026-09-12",
-      "summary": "冲刺港股IPO",
+      "url": "https://www.qbitai.com/2026/09/492573.html",
+      "date": "2026-09-19",
+      "summary": "设计、前端一口气全干了，结果后端没来上班",
       "tag": "AI"
     },
     {
       "id": "n-68747470733a",
-      "title": "陶哲轩邓煜究竟在反对什么：AI暴力解题摧毁人类数学精神",
+      "title": "Nature：AI重生到1900，这一世抢先爱因斯坦提出光量子",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/09/487653.html",
-      "date": "2026-09-12",
-      "summary": "25位菲尔兹奖得主联名吹哨",
+      "url": "https://www.qbitai.com/2026/09/492550.html",
+      "date": "2026-09-19",
+      "summary": "AI能否提出相对论？",
       "tag": "AI"
     },
     {
       "id": "n-68747470733a",
-      "title": "银行Agent上岗：4200万小微经营者可用，信贷、票据、财税一把梭",
+      "title": "千万奖池找“鲸锐”！单项奖金200万，只等一个最会用AI讲故事的你",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/09/487631.html",
-      "date": "2026-09-11",
-      "summary": "看清「一个真正的人」",
+      "url": "https://www.qbitai.com/2026/09/492501.html",
+      "date": "2026-09-19",
+      "summary": "1000万，把才华送上真正的大舞台",
+      "tag": "AI"
+    },
+    {
+      "id": "n-68747470733a",
+      "title": "华为汪涛：华为要打造AI算力底座，只做好一颗芯片远远不够",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/09/492476.html",
+      "date": "2026-09-19",
+      "summary": "CANN跨过拐点，华为补上软件生态",
+      "tag": "AI"
+    },
+    {
+      "id": "n-68747470733a",
+      "title": "陶哲轩代表SAIR Foundation宣布正式启动“开放数学模型计划”",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/09/492467.html",
+      "date": "2026-09-19",
+      "summary": "让开放模型与可负担的算力成为数学研究的共享基石",
+      "tag": "AI"
+    },
+    {
+      "id": "n-68747470733a",
+      "title": "AI离“理解万物”还有多远？先拿癌细胞和行星轨道试试水",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/09/492429.html",
+      "date": "2026-09-19",
+      "summary": "同一预测核心，跨七类系统验证",
+      "tag": "AI"
+    },
+    {
+      "id": "n-68747470733a",
+      "title": "无问芯穹与华环电子签署战略合作，共同探索国产异构算力AI基础设施新方向",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/09/492426.html",
+      "date": "2026-09-18",
+      "summary": "协同布局AI基础设施",
+      "tag": "AI"
+    },
+    {
+      "id": "n-68747470733a",
+      "title": "达卯科技算电协同2.0平台入选2026国际数字能源展重大成果发布",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/09/492421.html",
+      "date": "2026-09-18",
+      "summary": "成果中唯一聚焦算电协同全链路运营的AI技术产品",
+      "tag": "AI"
+    },
+    {
+      "id": "n-68747470733a",
+      "title": "Your Agent Aced the Task. Will It Do It Again?",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/ibm-research/altk-evolve-consistency",
+      "date": "2026-09-15",
+      "summary": "",
       "tag": "Agent"
     },
     {
       "id": "n-68747470733a",
-      "title": "啊？Anthropic最高320万招销售，只为服务Meta",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/09/487573.html",
-      "date": "2026-09-11",
-      "summary": "原来你俩互相下单呢",
-      "tag": "AI"
-    },
-    {
-      "id": "n-68747470733a",
-      "title": "百度秒哒再升级！让最懂业务的人，亲手造自己的系统",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/09/487415.html",
-      "date": "2026-09-11",
-      "summary": "把开发、交付和接单全打通了",
-      "tag": "AI"
-    },
-    {
-      "id": "n-68747470733a",
-      "title": "不简单，“吃货快乐榜”也全面AI化了",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/09/487282.html",
-      "date": "2026-09-11",
-      "summary": "",
-      "tag": "AI"
-    },
-    {
-      "id": "n-68747470733a",
-      "title": "Rebuilding AUTOMATIC1111 with Gradio Workflow",
+      "title": "Async GRPO with LoRA across HF Jobs: a bucket, a proxy, and no NCCL",
       "source": "Hugging Face Blog",
-      "url": "https://huggingface.co/blog/gradio-workflow-1111",
+      "url": "https://huggingface.co/blog/asyncgrpo-lora-hfjobs",
       "date": "2026-09-10",
       "summary": "",
       "tag": "AI"
-    },
-    {
-      "id": "n-68747470733a",
-      "title": "IBM releases SOTA Granite Time Series PatchTST-FM-r2 model with commercial-friendly license",
-      "source": "Hugging Face Blog",
-      "url": "https://huggingface.co/blog/ibm-research/ibm-releases-sota-granite-time-series",
-      "date": "2026-09-09",
-      "summary": "",
-      "tag": "大模型"
     }
   ]
 }
