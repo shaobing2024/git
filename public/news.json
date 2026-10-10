@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-10-03",
+  "lastUpdated": "2026-10-10",
   "sources": [
     {
       "name": "量子位",
@@ -21,111 +21,111 @@
   "items": [
     {
       "id": "n-68747470733a",
-      "title": "DeepSeek扩招！弹性计算团队大量HC，尤其需要资深工程师",
+      "title": "特斯拉FSD，在欧洲被打回原形",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/10/501381.html",
-      "date": "2026-10-03",
-      "summary": "岗位JD甩了篇技术报告",
+      "url": "https://www.qbitai.com/2026/10/502467.html",
+      "date": "2026-10-10",
+      "summary": "马斯克反而发文道谢？",
       "tag": "AI"
     },
     {
       "id": "n-68747470733a",
-      "title": "OpenAI安全团队持续地震！负责人离职，三名员工因泄密被开",
+      "title": "TRAE终于把Code和Work合并了",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/10/501368.html",
-      "date": "2026-10-03",
-      "summary": "又咋啦。。。",
+      "url": "https://www.qbitai.com/2026/10/502426.html",
+      "date": "2026-10-09",
+      "summary": "大写的方便",
       "tag": "AI"
     },
     {
       "id": "n-68747470733a",
-      "title": "Jev估值100亿美元！创始人Diogo Almeida回答一切",
+      "title": "联想天禧自研代码智能体TianxiCode斩获SWE-bench-Live全球第一",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/10/500148.html",
-      "date": "2026-10-03",
-      "summary": "",
-      "tag": "AI"
-    },
-    {
-      "id": "n-68747470733a",
-      "title": "openJiuwen X-Router自演进模型路由技术首发，昇腾亲和，Agent越跑越省，实测减少50+%Token消耗",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/10/500098.html",
-      "date": "2026-10-02",
-      "summary": "让每一次请求选对模型，让每一次反馈都成为下一次更优、更省的选择",
+      "url": "https://www.qbitai.com/2026/10/502422.html",
+      "date": "2026-10-09",
+      "summary": "联想天禧AI自主研发的专业代码智能体框架TianxiCode 以71%的问题解决率登顶全球第一名",
       "tag": "Agent"
     },
     {
       "id": "n-68747470733a",
-      "title": "丘成桐新论文致谢了GPT和Claude",
+      "title": "0.2秒急停、秒级重规划！因果智能走进真实世界",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/10/499991.html",
-      "date": "2026-10-02",
-      "summary": "44年前被亲自列入问题清单",
-      "tag": "大模型"
-    },
-    {
-      "id": "n-68747470733a",
-      "title": "arXiv最严新规！每人每月最多提交2篇，拒稿不退额度",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/10/499958.html",
-      "date": "2026-10-02",
-      "summary": "换区也没用",
+      "url": "https://www.qbitai.com/2026/10/502411.html",
+      "date": "2026-10-09",
+      "summary": "这是一台机器人正在关闭微波炉门时，因人手突然插进来而紧急悬停的时间",
       "tag": "AI"
     },
     {
       "id": "n-68747470733a",
-      "title": "Open-sourcing AstaBrief, the fast report-generation model in Asta",
+      "title": "字节找到了DeepSeek时强时弱的原因",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/10/502364.html",
+      "date": "2026-10-09",
+      "summary": "答不答得对，得看Token站位",
+      "tag": "AI"
+    },
+    {
+      "id": "n-68747470733a",
+      "title": "《柳叶刀》研究表明：AI 有望改善医患关系",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/10/502359.html",
+      "date": "2026-10-09",
+      "summary": "Google 研究成果首次登上《柳叶刀》主刊",
+      "tag": "AI"
+    },
+    {
+      "id": "n-68747470733a",
+      "title": "灵巧操作头号玩家：Sharpa把指尖「触觉」进化到全面「体感」",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/10/502330.html",
+      "date": "2026-10-09",
+      "summary": "机器人摆脱展会、舞台Demo，产生真实商业价值，究竟需要哪些东西？",
+      "tag": "AI"
+    },
+    {
+      "id": "n-68747470733a",
+      "title": "清华具身模型登顶全球第一！突围GPT-6、英伟达，不靠外挂和额外数据",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/10/502125.html",
+      "date": "2026-10-09",
+      "summary": "星动纪元选择将视频预测与动作学习分阶段训练，重点不是「视频、动作一锅炖」，而是把两者「解耦」，重新「排序」。",
+      "tag": "大模型"
+    },
+    {
+      "id": "n-68747470733a",
+      "title": "尊界深夜回应“刹车踏板断裂”，懂车帝再发声",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/10/502114.html",
+      "date": "2026-10-09",
+      "summary": "江淮再度跌停",
+      "tag": "AI"
+    },
+    {
+      "id": "n-68747470733a",
+      "title": "openJiuwen发布并开源企业级AgentOS，加速智能体规模落地企业",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/10/502106.html",
+      "date": "2026-10-09",
+      "summary": "多Agent协同还能自我进化",
+      "tag": "开源"
+    },
+    {
+      "id": "n-68747470733a",
+      "title": "Impactful scheduling for GPU clusters",
       "source": "Hugging Face Blog",
-      "url": "https://huggingface.co/blog/allenai/astabrief",
-      "date": "2026-10-02",
+      "url": "https://huggingface.co/blog/allenai/impactful-scheduling",
+      "date": "2026-10-09",
       "summary": "",
-      "tag": "大模型"
+      "tag": "AI"
     },
     {
       "id": "n-68747470733a",
-      "title": "AutoSynthData: Generating Training Data for Enterprise Agents",
+      "title": "The model that didn t exist, so you made it yourself",
       "source": "Hugging Face Blog",
-      "url": "https://huggingface.co/blog/ServiceNow-AI/autosynthdata",
-      "date": "2026-10-02",
+      "url": "https://huggingface.co/blog/building-with-ml-intern",
+      "date": "2026-10-08",
       "summary": "",
-      "tag": "Agent"
-    },
-    {
-      "id": "n-68747470733a",
-      "title": "何恺明团队新作：看猫片就能学会ARC挑战",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/10/499812.html",
-      "date": "2026-10-01",
-      "summary": "用ImageNet训练encoder",
-      "tag": "AI"
-    },
-    {
-      "id": "n-68747470733a",
-      "title": "谷歌Gemini 4突然发布！RSI加持，GPT和Opus都让让",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/10/499663.html",
-      "date": "2026-10-01",
-      "summary": "价格只有Astra一半",
       "tag": "大模型"
-    },
-    {
-      "id": "n-68747470733a",
-      "title": "OpenAI推理之父最新访谈！数学只是多智能体时代的开胃菜",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/09/499654.html",
-      "date": "2026-09-30",
-      "summary": "千禧年难题的突破，10000个Agent最多占了10%的功劳。",
-      "tag": "Agent"
-    },
-    {
-      "id": "n-68747470733a",
-      "title": "直播回顾：工业AI的下一个机会在哪？",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/09/499605.html",
-      "date": "2026-09-30",
-      "summary": "什么样的AI才适合工业现场？企业真正开始做工业AI时，又该从哪里下手？",
-      "tag": "AI"
     }
   ]
 }

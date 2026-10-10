@@ -56,9 +56,9 @@
         "prototype ready",
         "workflow automation"
       ],
-      "stars": 3812,
-      "forks": 364,
-      "updatedAt": "2026-07-20",
+      "stars": 7120,
+      "forks": 646,
+      "updatedAt": "2026-10-10",
       "score": 86
     },
     {
@@ -75,9 +75,9 @@
         "agent operations",
         "agent orchestration"
       ],
-      "stars": 6300,
-      "forks": 103,
-      "updatedAt": "2026-10-03",
+      "stars": 6337,
+      "forks": 108,
+      "updatedAt": "2026-10-10",
       "score": 92
     },
     {
@@ -95,9 +95,9 @@
         "autogpt",
         "autonomous agents"
       ],
-      "stars": 30261,
-      "forks": 3556,
-      "updatedAt": "2026-10-03",
+      "stars": 30350,
+      "forks": 3584,
+      "updatedAt": "2026-10-10",
       "score": 95
     },
     {
@@ -115,9 +115,9 @@
         "ai detection",
         "ai humanizer"
       ],
-      "stars": 513,
-      "forks": 54,
-      "updatedAt": "2026-10-03",
+      "stars": 525,
+      "forks": 58,
+      "updatedAt": "2026-10-10",
       "score": 78
     },
     {
@@ -135,9 +135,9 @@
         "reinforcement learning",
         "workflow automation"
       ],
-      "stars": 10784,
+      "stars": 10793,
       "forks": 1003,
-      "updatedAt": "2026-10-03",
+      "updatedAt": "2026-10-10",
       "score": 83
     },
     {
@@ -155,9 +155,9 @@
         "code interpreter",
         "copilot"
       ],
-      "stars": 14138,
-      "forks": 1075,
-      "updatedAt": "2026-10-03",
+      "stars": 14270,
+      "forks": 1101,
+      "updatedAt": "2026-10-10",
       "score": 94
     },
     {
@@ -175,9 +175,9 @@
         "agent framework",
         "low-code"
       ],
-      "stars": 157779,
-      "forks": 24897,
-      "updatedAt": "2026-10-03",
+      "stars": 158096,
+      "forks": 24961,
+      "updatedAt": "2026-10-10",
       "score": 97
     },
     {
@@ -195,9 +195,9 @@
         "openai compatible",
         "quantization"
       ],
-      "stars": 182113,
-      "forks": 18091,
-      "updatedAt": "2026-10-03",
+      "stars": 182655,
+      "forks": 18191,
+      "updatedAt": "2026-10-10",
       "score": 96
     },
     {
@@ -215,9 +215,9 @@
         "collaboration",
         "hand-drawn"
       ],
-      "stars": 133456,
-      "forks": 15563,
-      "updatedAt": "2026-10-03",
+      "stars": 133614,
+      "forks": 15633,
+      "updatedAt": "2026-10-10",
       "score": 90
     },
     {
@@ -235,9 +235,9 @@
         "outliner",
         "local-first"
       ],
-      "stars": 45119,
-      "forks": 2828,
-      "updatedAt": "2026-10-03",
+      "stars": 45205,
+      "forks": 2829,
+      "updatedAt": "2026-10-10",
       "score": 85
     },
     {
@@ -255,9 +255,9 @@
         "tutorials",
         "roadmap"
       ],
-      "stars": 285733,
-      "forks": 36518,
-      "updatedAt": "2026-10-03",
+      "stars": 286306,
+      "forks": 36575,
+      "updatedAt": "2026-10-10",
       "score": 93
     },
     {
@@ -275,9 +275,9 @@
         "reference",
         "prototyping"
       ],
-      "stars": 485835,
-      "forks": 53687,
-      "updatedAt": "2026-10-03",
+      "stars": 487271,
+      "forks": 53969,
+      "updatedAt": "2026-10-10",
       "score": 92
     },
     {
@@ -295,9 +295,9 @@
         "image generation",
         "local"
       ],
-      "stars": 136008,
-      "forks": 16120,
-      "updatedAt": "2026-10-03",
+      "stars": 136795,
+      "forks": 16277,
+      "updatedAt": "2026-10-10",
       "score": 91
     },
     {
@@ -315,9 +315,9 @@
         "easy-to-use",
         "presets"
       ],
-      "stars": 53285,
-      "forks": 8626,
-      "updatedAt": "2026-10-03",
+      "stars": 53355,
+      "forks": 8636,
+      "updatedAt": "2026-10-10",
       "score": 88
     },
     {
@@ -335,9 +335,9 @@
         "no-code",
         "self-hosted"
       ],
-      "stars": 206587,
-      "forks": 60987,
-      "updatedAt": "2026-10-03",
+      "stars": 206935,
+      "forks": 61051,
+      "updatedAt": "2026-10-10",
       "score": 90
     },
     {
@@ -355,9 +355,9 @@
         "low-code",
         "rag"
       ],
-      "stars": 155484,
-      "forks": 10176,
-      "updatedAt": "2026-10-03",
+      "stars": 155480,
+      "forks": 10197,
+      "updatedAt": "2026-10-10",
       "score": 87
     },
     {
@@ -375,9 +375,9 @@
         "catalog",
         "reusable"
       ],
-      "stars": 27858,
-      "forks": 1896,
-      "updatedAt": "2026-10-03",
+      "stars": 27981,
+      "forks": 1918,
+      "updatedAt": "2026-10-10",
       "score": 95
     },
     {
@@ -395,9 +395,9 @@
         "plugins",
         "directory"
       ],
-      "stars": 5790,
-      "forks": 430,
-      "updatedAt": "2026-10-03",
+      "stars": 5827,
+      "forks": 433,
+      "updatedAt": "2026-10-10",
       "score": 84
     },
     {
@@ -415,9 +415,9 @@
         "plugins",
         "registry"
       ],
-      "stars": 9480,
-      "forks": 1491,
-      "updatedAt": "2026-10-03",
+      "stars": 9500,
+      "forks": 1492,
+      "updatedAt": "2026-10-10",
       "score": 89
     },
     {
@@ -435,9 +435,9 @@
         "official",
         "reusable"
       ],
-      "stars": 179526,
-      "forks": 21222,
-      "updatedAt": "2026-10-03",
+      "stars": 180336,
+      "forks": 21342,
+      "updatedAt": "2026-10-10",
       "score": 95
     },
     {
@@ -455,9 +455,9 @@
         "awesome",
         "directory"
       ],
-      "stars": 76429,
-      "forks": 8936,
-      "updatedAt": "2026-10-03",
+      "stars": 76813,
+      "forks": 9022,
+      "updatedAt": "2026-10-10",
       "score": 86
     },
     {
@@ -495,9 +495,9 @@
         "workflow",
         "multi-domain"
       ],
-      "stars": 184,
+      "stars": 193,
       "forks": 32,
-      "updatedAt": "2026-10-02",
+      "updatedAt": "2026-10-09",
       "score": 84
     },
     {
@@ -515,9 +515,9 @@
         "awesome",
         "mcp"
       ],
-      "stars": 147,
+      "stars": 150,
       "forks": 18,
-      "updatedAt": "2026-10-03",
+      "updatedAt": "2026-10-10",
       "score": 79
     },
     {
@@ -536,9 +536,9 @@
         "subagent",
         "methodology"
       ],
-      "stars": 294883,
-      "forks": 26353,
-      "updatedAt": "2026-10-03",
+      "stars": 297212,
+      "forks": 26533,
+      "updatedAt": "2026-10-10",
       "score": 99
     },
     {
@@ -557,9 +557,9 @@
         "skills",
         "cross-platform"
       ],
-      "stars": 272175,
-      "forks": 40645,
-      "updatedAt": "2026-10-03",
+      "stars": 276474,
+      "forks": 41235,
+      "updatedAt": "2026-10-10",
       "score": 98
     },
     {
@@ -577,9 +577,9 @@
         "awesome",
         "directory"
       ],
-      "stars": 55014,
-      "forks": 4781,
-      "updatedAt": "2026-10-03",
+      "stars": 55382,
+      "forks": 4804,
+      "updatedAt": "2026-10-10",
       "score": 95
     },
     {
@@ -597,9 +597,9 @@
         "plugins",
         "skills"
       ],
-      "stars": 37353,
-      "forks": 4206,
-      "updatedAt": "2026-10-03",
+      "stars": 37632,
+      "forks": 4238,
+      "updatedAt": "2026-10-10",
       "score": 94
     },
     {
@@ -617,9 +617,9 @@
         "agents",
         "cross-platform"
       ],
-      "stars": 27472,
-      "forks": 3871,
-      "updatedAt": "2026-10-03",
+      "stars": 27969,
+      "forks": 3926,
+      "updatedAt": "2026-10-10",
       "score": 92
     },
     {
@@ -637,9 +637,9 @@
         "skills",
         "awesome"
       ],
-      "stars": 6267,
+      "stars": 6297,
       "forks": 691,
-      "updatedAt": "2026-10-03",
+      "updatedAt": "2026-10-10",
       "score": 88
     },
     {
@@ -657,11 +657,11 @@
         "awesome",
         "registry"
       ],
-      "stars": 52929,
-      "forks": 5048,
-      "updatedAt": "2026-10-03",
+      "stars": 53040,
+      "forks": 5049,
+      "updatedAt": "2026-10-10",
       "score": 93
     }
   ],
-  "lastUpdated": "2026-10-03"
+  "lastUpdated": "2026-10-10"
 }
