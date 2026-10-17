@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-10-10",
+  "lastUpdated": "2026-10-17",
   "sources": [
     {
       "name": "量子位",
@@ -21,109 +21,109 @@
   "items": [
     {
       "id": "n-68747470733a",
-      "title": "特斯拉FSD，在欧洲被打回原形",
+      "title": "清华特奖得主AI创业再+1：GeoPT一作入局物理世界模型",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/10/502467.html",
-      "date": "2026-10-10",
-      "summary": "马斯克反而发文道谢？",
+      "url": "https://www.qbitai.com/2026/10/503880.html",
+      "date": "2026-10-16",
+      "summary": "从搭载物理建模能力的世界模型切入",
       "tag": "AI"
     },
     {
       "id": "n-68747470733a",
-      "title": "TRAE终于把Code和Work合并了",
+      "title": "从“看懂世界”到“预演下一步”：世界模型与 VLA，如何让机器人拥有真正的“具身大脑”？",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/10/502426.html",
-      "date": "2026-10-09",
-      "summary": "大写的方便",
+      "url": "https://www.qbitai.com/2026/10/503865.html",
+      "date": "2026-10-16",
+      "summary": "VLA解决“能干”，世界模型解决“想清楚再干”",
       "tag": "AI"
     },
     {
       "id": "n-68747470733a",
-      "title": "联想天禧自研代码智能体TianxiCode斩获SWE-bench-Live全球第一",
+      "title": "说真话就能拿10万？网易叭哥说重金求“真需求”，不卡专业学历",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/10/502422.html",
-      "date": "2026-10-09",
-      "summary": "联想天禧AI自主研发的专业代码智能体框架TianxiCode 以71%的问题解决率登顶全球第一名",
+      "url": "https://www.qbitai.com/2026/10/503861.html",
+      "date": "2026-10-16",
+      "summary": "网易首个AI原生语音Agent「网易叭哥说」上线 “用户荣誉联创计划”，投入 10 万元征集产品建议",
       "tag": "Agent"
     },
     {
       "id": "n-68747470733a",
-      "title": "0.2秒急停、秒级重规划！因果智能走进真实世界",
+      "title": "霸榜三大基准！优必选 Thinker-WM：多模态统一表征，单模型实现六大能力",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/10/502411.html",
-      "date": "2026-10-09",
-      "summary": "这是一台机器人正在关闭微波炉门时，因人手突然插进来而紧急悬停的时间",
-      "tag": "AI"
+      "url": "https://www.qbitai.com/2026/10/503843.html",
+      "date": "2026-10-16",
+      "summary": "优必选 Thinker-WM在三大公认具身世界模型基准评测中全部拿下第一名",
+      "tag": "多模态"
     },
     {
       "id": "n-68747470733a",
-      "title": "字节找到了DeepSeek时强时弱的原因",
+      "title": "范式智能联合睿思智联推出开源一站式 生产级 AI 部署平台 “模域ModelSphere”",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/10/502364.html",
-      "date": "2026-10-09",
-      "summary": "答不答得对，得看Token站位",
-      "tag": "AI"
-    },
-    {
-      "id": "n-68747470733a",
-      "title": "《柳叶刀》研究表明：AI 有望改善医患关系",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/10/502359.html",
-      "date": "2026-10-09",
-      "summary": "Google 研究成果首次登上《柳叶刀》主刊",
-      "tag": "AI"
-    },
-    {
-      "id": "n-68747470733a",
-      "title": "灵巧操作头号玩家：Sharpa把指尖「触觉」进化到全面「体感」",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/10/502330.html",
-      "date": "2026-10-09",
-      "summary": "机器人摆脱展会、舞台Demo，产生真实商业价值，究竟需要哪些东西？",
-      "tag": "AI"
-    },
-    {
-      "id": "n-68747470733a",
-      "title": "清华具身模型登顶全球第一！突围GPT-6、英伟达，不靠外挂和额外数据",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/10/502125.html",
-      "date": "2026-10-09",
-      "summary": "星动纪元选择将视频预测与动作学习分阶段训练，重点不是「视频、动作一锅炖」，而是把两者「解耦」，重新「排序」。",
-      "tag": "大模型"
-    },
-    {
-      "id": "n-68747470733a",
-      "title": "尊界深夜回应“刹车踏板断裂”，懂车帝再发声",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/10/502114.html",
-      "date": "2026-10-09",
-      "summary": "江淮再度跌停",
-      "tag": "AI"
-    },
-    {
-      "id": "n-68747470733a",
-      "title": "openJiuwen发布并开源企业级AgentOS，加速智能体规模落地企业",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/10/502106.html",
-      "date": "2026-10-09",
-      "summary": "多Agent协同还能自我进化",
+      "url": "https://www.qbitai.com/2026/10/503829.html",
+      "date": "2026-10-16",
+      "summary": "范式智能技术集团有限公司联合北京睿思智联科技有限公司宣布，一站式生产级 AI 部署平台“模域”正式上线。",
       "tag": "开源"
     },
     {
       "id": "n-68747470733a",
-      "title": "Impactful scheduling for GPU clusters",
+      "title": "68岁亚马逊CTO：别让恐惧，替企业做AI决策",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/10/503815.html",
+      "date": "2026-10-16",
+      "summary": "经验没有压缩算法",
+      "tag": "AI"
+    },
+    {
+      "id": "n-68747470733a",
+      "title": "超1亿元融资砸向四川具身科技！要把「情绪价值」卖进千家万户",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/10/503782.html",
+      "date": "2026-10-16",
+      "summary": "9.8万元起售，冲刺万台量产",
+      "tag": "AI"
+    },
+    {
+      "id": "n-68747470733a",
+      "title": "百度世界2026五大亮点曝光，企业和开发者值得关注什么？",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/10/503779.html",
+      "date": "2026-10-16",
+      "summary": "10月15日，百度官方公众号发文公布百度世界2026五大亮点",
+      "tag": "AI"
+    },
+    {
+      "id": "n-68747470733a",
+      "title": "中国机器人羽毛球连打1452拍！拿下吉尼斯，波士顿动力大佬被硬控",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/10/503756.html",
+      "date": "2026-10-16",
+      "summary": "背后是一套通用物理运动平台",
+      "tag": "AI"
+    },
+    {
+      "id": "n-68747470733a",
+      "title": "刚刚，Gemini 4终于来了：谷歌重回御三家，API限时半价",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/10/503701.html",
+      "date": "2026-10-16",
+      "summary": "谷歌就是季节性气候模型公司",
+      "tag": "大模型"
+    },
+    {
+      "id": "n-68747470733a",
+      "title": "Scaling Indic Pretraining: 2.8 Trillion Tokens and an Open Data Generation Pipeline",
       "source": "Hugging Face Blog",
-      "url": "https://huggingface.co/blog/allenai/impactful-scheduling",
-      "date": "2026-10-09",
+      "url": "https://huggingface.co/blog/nvidia/scaling-indic-pretraining",
+      "date": "2026-10-16",
       "summary": "",
       "tag": "AI"
     },
     {
       "id": "n-68747470733a",
-      "title": "The model that didn t exist, so you made it yourself",
+      "title": "Welcome Beam: a 501B open model you can own, customize, and scale",
       "source": "Hugging Face Blog",
-      "url": "https://huggingface.co/blog/building-with-ml-intern",
-      "date": "2026-10-08",
+      "url": "https://huggingface.co/blog/reflection-beam",
+      "date": "2026-10-16",
       "summary": "",
       "tag": "大模型"
     }
