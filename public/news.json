@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-10-17",
+  "lastUpdated": "2026-10-24",
   "sources": [
     {
       "name": "量子位",
@@ -21,111 +21,111 @@
   "items": [
     {
       "id": "n-68747470733a",
-      "title": "清华特奖得主AI创业再+1：GeoPT一作入局物理世界模型",
+      "title": "百度世界2026前瞻：10+重磅分论坛，全面解码AI时代的智能组织进化路径",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/10/503880.html",
-      "date": "2026-10-16",
-      "summary": "从搭载物理建模能力的世界模型切入",
+      "url": "https://www.qbitai.com/2026/10/504901.html",
+      "date": "2026-10-23",
+      "summary": "10月21日，百度官方公众号发文披露了百度世界2026分论坛的更多议程信息。",
       "tag": "AI"
     },
     {
       "id": "n-68747470733a",
-      "title": "从“看懂世界”到“预演下一步”：世界模型与 VLA，如何让机器人拥有真正的“具身大脑”？",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/10/503865.html",
-      "date": "2026-10-16",
-      "summary": "VLA解决“能干”，世界模型解决“想清楚再干”",
+      "title": "LitPivot: Developing research ideas through dynamic contextualization within the literature landscape",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/allenai/litpivot",
+      "date": "2026-10-23",
+      "summary": "",
       "tag": "AI"
     },
     {
       "id": "n-68747470733a",
-      "title": "说真话就能拿10万？网易叭哥说重金求“真需求”，不卡专业学历",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/10/503861.html",
-      "date": "2026-10-16",
-      "summary": "网易首个AI原生语音Agent「网易叭哥说」上线 “用户荣誉联创计划”，投入 10 万元征集产品建议",
-      "tag": "Agent"
+      "title": "Does Your Model Run on AWS Trainium? Look It Up",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/torch-neuronx-model-support",
+      "date": "2026-10-23",
+      "summary": "",
+      "tag": "大模型"
     },
     {
       "id": "n-68747470733a",
-      "title": "霸榜三大基准！优必选 Thinker-WM：多模态统一表征，单模型实现六大能力",
+      "title": "又一国产决策模型发布！准确率超过微软和Jev等决策模型",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/10/503843.html",
-      "date": "2026-10-16",
-      "summary": "优必选 Thinker-WM在三大公认具身世界模型基准评测中全部拿下第一名",
-      "tag": "多模态"
+      "url": "https://www.qbitai.com/2026/10/504879.html",
+      "date": "2026-10-22",
+      "summary": "10月22日，蚂蚁数科正式发布决策模型 LingDT-Decision-1.0。",
+      "tag": "AI"
     },
     {
       "id": "n-68747470733a",
-      "title": "范式智能联合睿思智联推出开源一站式 生产级 AI 部署平台 “模域ModelSphere”",
+      "title": "特斯拉利润腰斩，一夜跌没“通用汽车”！马斯克：FSD在中国也会遥遥领先",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/10/503829.html",
-      "date": "2026-10-16",
-      "summary": "范式智能技术集团有限公司联合北京睿思智联科技有限公司宣布，一站式生产级 AI 部署平台“模域”正式上线。",
+      "url": "https://www.qbitai.com/2026/10/504841.html",
+      "date": "2026-10-22",
+      "summary": "FSD一年增长70万付费用户",
+      "tag": "AI"
+    },
+    {
+      "id": "n-68747470733a",
+      "title": "既能“做选择题”，也能“做填空题”——星辰意图理解模型Xing4.0-29B-Intent发布",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/10/504832.html",
+      "date": "2026-10-22",
+      "summary": "中电信人工智能科技有限公司星辰通用人工智能实验室正式发布并开源意图理解专用模型 Xing4.0-29B-Intent",
       "tag": "开源"
     },
     {
       "id": "n-68747470733a",
-      "title": "68岁亚马逊CTO：别让恐惧，替企业做AI决策",
+      "title": "谁在给OpenAI供应具身数据？",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/10/503815.html",
-      "date": "2026-10-16",
-      "summary": "经验没有压缩算法",
+      "url": "https://www.qbitai.com/2026/10/504800.html",
+      "date": "2026-10-22",
+      "summary": "挤进全球Physical AI核心供应链",
       "tag": "AI"
     },
     {
       "id": "n-68747470733a",
-      "title": "超1亿元融资砸向四川具身科技！要把「情绪价值」卖进千家万户",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/10/503782.html",
-      "date": "2026-10-16",
-      "summary": "9.8万元起售，冲刺万台量产",
-      "tag": "AI"
-    },
-    {
-      "id": "n-68747470733a",
-      "title": "百度世界2026五大亮点曝光，企业和开发者值得关注什么？",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/10/503779.html",
-      "date": "2026-10-16",
-      "summary": "10月15日，百度官方公众号发文公布百度世界2026五大亮点",
-      "tag": "AI"
-    },
-    {
-      "id": "n-68747470733a",
-      "title": "中国机器人羽毛球连打1452拍！拿下吉尼斯，波士顿动力大佬被硬控",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/10/503756.html",
-      "date": "2026-10-16",
-      "summary": "背后是一套通用物理运动平台",
-      "tag": "AI"
-    },
-    {
-      "id": "n-68747470733a",
-      "title": "刚刚，Gemini 4终于来了：谷歌重回御三家，API限时半价",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/10/503701.html",
-      "date": "2026-10-16",
-      "summary": "谷歌就是季节性气候模型公司",
-      "tag": "大模型"
-    },
-    {
-      "id": "n-68747470733a",
-      "title": "Scaling Indic Pretraining: 2.8 Trillion Tokens and an Open Data Generation Pipeline",
+      "title": "Turning Database Grading into RL Rewards: Post-Training Agents with ThinkingBox",
       "source": "Hugging Face Blog",
-      "url": "https://huggingface.co/blog/nvidia/scaling-indic-pretraining",
-      "date": "2026-10-16",
+      "url": "https://huggingface.co/blog/microsoft/thinkingbox-training",
+      "date": "2026-10-22",
       "summary": "",
-      "tag": "AI"
+      "tag": "Agent"
     },
     {
       "id": "n-68747470733a",
-      "title": "Welcome Beam: a 501B open model you can own, customize, and scale",
+      "title": "Ensemble forecasting with IBM Granite time-series models",
       "source": "Hugging Face Blog",
-      "url": "https://huggingface.co/blog/reflection-beam",
-      "date": "2026-10-16",
+      "url": "https://huggingface.co/blog/ibm-research/granite-timeseries-ensemble-r1",
+      "date": "2026-10-22",
       "summary": "",
       "tag": "大模型"
+    },
+    {
+      "id": "n-68747470733a",
+      "title": "多智能体协同重构医疗AI！清华AIR孵化：医生AI分身“坐诊”医院",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/10/504734.html",
+      "date": "2026-10-21",
+      "summary": "医疗AI质变时刻",
+      "tag": "Agent"
+    },
+    {
+      "id": "n-68747470733a",
+      "title": "生数科技Motubrain团队将直播Physical AI训练全流程，持续半个月",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/10/504730.html",
+      "date": "2026-10-21",
+      "summary": "10月21日，生数科技世界模型团队正式开启Motubrain 2.0训练全流程公开直播",
+      "tag": "AI"
+    },
+    {
+      "id": "n-68747470733a",
+      "title": "LeCun押注的世界模型，中国一家清华系公司已经做进了机器人",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/10/504653.html",
+      "date": "2026-10-21",
+      "summary": "世界模型赛道新看点：千诀隐变量可辨识性方向的研究，比LeCun相近工作早一年，不堆画面预测，主打物理规律与跨本体复用。",
+      "tag": "AI"
     }
   ]
 }
