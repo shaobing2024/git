@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-10-24",
+  "lastUpdated": "2026-10-31",
   "sources": [
     {
       "name": "量子位",
@@ -21,111 +21,111 @@
   "items": [
     {
       "id": "n-68747470733a",
-      "title": "百度世界2026前瞻：10+重磅分论坛，全面解码AI时代的智能组织进化路径",
+      "title": "你的8G iPad里有12G内存！库克走了但他的刀法追着我砍",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/10/504901.html",
-      "date": "2026-10-23",
-      "summary": "10月21日，百度官方公众号发文披露了百度世界2026分论坛的更多议程信息。",
+      "url": "https://www.qbitai.com/2026/10/506884.html",
+      "date": "2026-10-31",
+      "summary": "苹果“牛奶倒河里”式操作翻红",
       "tag": "AI"
     },
     {
       "id": "n-68747470733a",
-      "title": "LitPivot: Developing research ideas through dynamic contextualization within the literature landscape",
-      "source": "Hugging Face Blog",
-      "url": "https://huggingface.co/blog/allenai/litpivot",
-      "date": "2026-10-23",
-      "summary": "",
+      "title": "世界模型首次指导设计芯片！超大核NPU700TOPS，99%算力可用",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/10/506866.html",
+      "date": "2026-10-31",
+      "summary": "AI算力利用“九九成”",
       "tag": "AI"
     },
     {
       "id": "n-68747470733a",
-      "title": "Does Your Model Run on AWS Trainium? Look It Up",
-      "source": "Hugging Face Blog",
-      "url": "https://huggingface.co/blog/torch-neuronx-model-support",
-      "date": "2026-10-23",
-      "summary": "",
+      "title": "刚刚，Claude宣布取消5小时限制！首批Ultra用户已「解封」",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/10/506855.html",
+      "date": "2026-10-31",
+      "summary": "200美元Ultra用户先用",
       "tag": "大模型"
     },
     {
       "id": "n-68747470733a",
-      "title": "又一国产决策模型发布！准确率超过微软和Jev等决策模型",
+      "title": "榜一，拿来吧你！智元这波双模型杀穿多榜榜单",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/10/504879.html",
-      "date": "2026-10-22",
-      "summary": "10月22日，蚂蚁数科正式发布决策模型 LingDT-Decision-1.0。",
+      "url": "https://www.qbitai.com/2026/10/506819.html",
+      "date": "2026-10-30",
+      "summary": "xs，还要给机器人打绩效",
       "tag": "AI"
     },
     {
       "id": "n-68747470733a",
-      "title": "特斯拉利润腰斩，一夜跌没“通用汽车”！马斯克：FSD在中国也会遥遥领先",
+      "title": "AI零帧起手写算子，反超DeepSeek人类手写巅峰：快了9.8%！",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/10/504841.html",
-      "date": "2026-10-22",
-      "summary": "FSD一年增长70万付费用户",
+      "url": "https://www.qbitai.com/2026/10/506785.html",
+      "date": "2026-10-30",
+      "summary": "之前还连登昇腾三榜第一",
       "tag": "AI"
     },
     {
       "id": "n-68747470733a",
-      "title": "既能“做选择题”，也能“做填空题”——星辰意图理解模型Xing4.0-29B-Intent发布",
+      "title": "“超能模式”重磅登场！联想天禧AI 4.5全端升级，三大场景打造“职场超能搭档”",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/10/504832.html",
-      "date": "2026-10-22",
-      "summary": "中电信人工智能科技有限公司星辰通用人工智能实验室正式发布并开源意图理解专用模型 Xing4.0-29B-Intent",
+      "url": "https://www.qbitai.com/2026/10/506779.html",
+      "date": "2026-10-30",
+      "summary": "10月30日，联想天禧AI 4.5迎来AIPC端正式发布。",
+      "tag": "AI"
+    },
+    {
+      "id": "n-68747470733a",
+      "title": "百度 APP 发布四大 AI 升级，搜索已实现递归自我进化",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/10/506771.html",
+      "date": "2026-10-30",
+      "summary": "",
+      "tag": "AI"
+    },
+    {
+      "id": "n-68747470733a",
+      "title": "好莱坞最缺的答案，被这家 10 亿美元估值的 AI 影视独角兽写进了片单",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/10/506747.html",
+      "date": "2026-10-30",
+      "summary": "创立 4 年，估值站上 10 亿美元——资本市场定价的不是一部电影，而是一套内容生产基础设施。",
+      "tag": "AI"
+    },
+    {
+      "id": "n-68747470733a",
+      "title": "英伟达团队基于 MiniMax H3 开源视频增强方案，最高支持 4K 重生成",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/10/506743.html",
+      "date": "2026-10-30",
+      "summary": "英伟达与麻省理工学院团队，在 Hugging Face 发布了视频增强项目 Open-H3-Regenerate-2K 的模型权重",
       "tag": "开源"
     },
     {
       "id": "n-68747470733a",
-      "title": "谁在给OpenAI供应具身数据？",
+      "title": "RSI立大功！国产开源登顶全球第一，1.3B OXR重塑OCR",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/10/504800.html",
-      "date": "2026-10-22",
-      "summary": "挤进全球Physical AI核心供应链",
+      "url": "https://www.qbitai.com/2026/10/506686.html",
+      "date": "2026-10-30",
+      "summary": "解析一切",
+      "tag": "开源"
+    },
+    {
+      "id": "n-68747470733a",
+      "title": "nemotron-halloween",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-halloween",
+      "date": "2026-10-30",
+      "summary": "",
       "tag": "AI"
     },
     {
       "id": "n-68747470733a",
-      "title": "Turning Database Grading into RL Rewards: Post-Training Agents with ThinkingBox",
+      "title": "Granite Switch 4.1.1 — Update models like you update software",
       "source": "Hugging Face Blog",
-      "url": "https://huggingface.co/blog/microsoft/thinkingbox-training",
-      "date": "2026-10-22",
-      "summary": "",
-      "tag": "Agent"
-    },
-    {
-      "id": "n-68747470733a",
-      "title": "Ensemble forecasting with IBM Granite time-series models",
-      "source": "Hugging Face Blog",
-      "url": "https://huggingface.co/blog/ibm-research/granite-timeseries-ensemble-r1",
-      "date": "2026-10-22",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1",
+      "date": "2026-10-29",
       "summary": "",
       "tag": "大模型"
-    },
-    {
-      "id": "n-68747470733a",
-      "title": "多智能体协同重构医疗AI！清华AIR孵化：医生AI分身“坐诊”医院",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/10/504734.html",
-      "date": "2026-10-21",
-      "summary": "医疗AI质变时刻",
-      "tag": "Agent"
-    },
-    {
-      "id": "n-68747470733a",
-      "title": "生数科技Motubrain团队将直播Physical AI训练全流程，持续半个月",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/10/504730.html",
-      "date": "2026-10-21",
-      "summary": "10月21日，生数科技世界模型团队正式开启Motubrain 2.0训练全流程公开直播",
-      "tag": "AI"
-    },
-    {
-      "id": "n-68747470733a",
-      "title": "LeCun押注的世界模型，中国一家清华系公司已经做进了机器人",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/10/504653.html",
-      "date": "2026-10-21",
-      "summary": "世界模型赛道新看点：千诀隐变量可辨识性方向的研究，比LeCun相近工作早一年，不堆画面预测，主打物理规律与跨本体复用。",
-      "tag": "AI"
     }
   ]
 }
