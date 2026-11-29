@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-21",
+  "lastUpdated": "2026-11-29",
   "sources": [
     {
       "name": "量子位",
@@ -21,111 +21,111 @@
   "items": [
     {
       "id": "n-68747470733a",
-      "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
-      "source": "Hugging Face Blog",
-      "url": "https://huggingface.co/blog/inkling2mini",
-      "date": "2026-11-20",
-      "summary": "",
+      "title": "200亿美元…史上最贵AI自媒体",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513577.html",
+      "date": "2026-11-28",
+      "summary": "这可能是有史以来，ROI（投资回报率）最高的个人博客。",
       "tag": "AI"
     },
     {
       "id": "n-68747470733a",
-      "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
-      "source": "Hugging Face Blog",
-      "url": "https://huggingface.co/blog/harness-adapters-at-scale",
-      "date": "2026-11-20",
-      "summary": "",
+      "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513555.html",
+      "date": "2026-11-28",
+      "summary": "这两天转投Gemini的有福了！",
       "tag": "大模型"
     },
     {
       "id": "n-68747470733a",
-      "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
-      "source": "Hugging Face Blog",
-      "url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
-      "date": "2026-11-18",
-      "summary": "",
-      "tag": "AI"
-    },
-    {
-      "id": "n-68747470733a",
-      "title": "Why your fine-tuning job takes longer than the FLOPs say",
-      "source": "Hugging Face Blog",
-      "url": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
-      "date": "2026-11-18",
-      "summary": "",
-      "tag": "AI"
-    },
-    {
-      "id": "n-68747470733a",
-      "title": "Time-Series Models in the Streamhouse: A New Frontier and Use Cases",
-      "source": "Hugging Face Blog",
-      "url": "https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse",
-      "date": "2026-11-18",
-      "summary": "",
-      "tag": "大模型"
-    },
-    {
-      "id": "n-68747470733a",
-      "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
-      "source": "Hugging Face Blog",
-      "url": "https://huggingface.co/blog/moe-expert-streaming",
-      "date": "2026-11-18",
-      "summary": "",
-      "tag": "AI"
-    },
-    {
-      "id": "n-68747470733a",
-      "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
-      "source": "Hugging Face Blog",
-      "url": "https://huggingface.co/blog/rumble-2-flash",
-      "date": "2026-11-18",
-      "summary": "",
-      "tag": "大模型"
-    },
-    {
-      "id": "n-68747470733a",
-      "title": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
-      "source": "Hugging Face Blog",
-      "url": "https://huggingface.co/blog/openrouter",
-      "date": "2026-11-16",
-      "summary": "",
+      "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513535.html",
+      "date": "2026-11-28",
+      "summary": "国产芯片训千亿大模型，终于有人把施工图纸摊开了",
       "tag": "开源"
     },
     {
       "id": "n-68747470733a",
-      "title": "Build a Robot Pick-and-Place Simulation with SimReady Assets",
+      "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513507.html",
+      "date": "2026-11-28",
+      "summary": "这还只是热身",
+      "tag": "AI"
+    },
+    {
+      "id": "n-68747470733a",
+      "title": "最新：黎曼猜想证明通过独立验证！",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513484.html",
+      "date": "2026-11-28",
+      "summary": "六种检查全通过",
+      "tag": "AI"
+    },
+    {
+      "id": "n-68747470733a",
+      "title": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513463.html",
+      "date": "2026-11-28",
+      "summary": "为了证明黎曼猜想，他已经准备了十几年",
+      "tag": "大模型"
+    },
+    {
+      "id": "n-68747470733a",
+      "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513428.html",
+      "date": "2026-11-28",
+      "summary": "这种大模型现做的即时交互工具，能不能来一波知识付费？",
+      "tag": "大模型"
+    },
+    {
+      "id": "n-68747470733a",
+      "title": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513352.html",
+      "date": "2026-11-27",
+      "summary": "一支团队在真机上验证的成果，可以成为下一支团队继续开发的起点。",
+      "tag": "AI"
+    },
+    {
+      "id": "n-68747470733a",
+      "title": "全国首批首家！商汤大装置获Token工厂智算能力最高评级",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513346.html",
+      "date": "2026-11-27",
+      "summary": "商汤大装置Token工厂获得中国信通院Token工厂智算能力评估“全栈服务型·领先级”评级认证",
+      "tag": "AI"
+    },
+    {
+      "id": "n-68747470733a",
+      "title": "韦东奕再获大奖！攻克近140年数学难题，获两位院士共同提名",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513320.html",
+      "date": "2026-11-27",
+      "summary": "淡泊名利，实至名归🎉",
+      "tag": "AI"
+    },
+    {
+      "id": "n-68747470733a",
+      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
       "source": "Hugging Face Blog",
-      "url": "https://huggingface.co/blog/nvidia/simready-assets-robot-pick-and-place",
-      "date": "2026-11-13",
+      "url": "https://huggingface.co/blog/video-trainium3",
+      "date": "2026-11-27",
       "summary": "",
       "tag": "AI"
     },
     {
       "id": "n-68747470733a",
-      "title": "XYBench: Helping with the problem behind the question",
+      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
       "source": "Hugging Face Blog",
-      "url": "https://huggingface.co/blog/allenai/xybench",
-      "date": "2026-11-13",
-      "summary": "",
-      "tag": "AI"
-    },
-    {
-      "id": "n-68747470733a",
-      "title": "llama.cpp v1.0.0 : A stronger foundation for the local AI ecosystem",
-      "source": "Hugging Face Blog",
-      "url": "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
-      "date": "2026-11-13",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+      "date": "2026-11-26",
       "summary": "",
       "tag": "开源"
-    },
-    {
-      "id": "n-68747470733a",
-      "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
-      "source": "Hugging Face Blog",
-      "url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
-      "date": "2026-11-12",
-      "summary": "",
-      "tag": "大模型"
     }
   ]
 }
