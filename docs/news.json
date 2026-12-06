@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29",
+  "lastUpdated": "2026-12-06",
   "sources": [
     {
       "name": "量子位",
@@ -21,111 +21,111 @@
   "items": [
     {
       "id": "n-68747470733a",
-      "title": "200亿美元…史上最贵AI自媒体",
+      "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/11/513577.html",
-      "date": "2026-11-28",
-      "summary": "这可能是有史以来，ROI（投资回报率）最高的个人博客。",
+      "url": "https://www.qbitai.com/2026/12/515552.html",
+      "date": "2026-12-05",
+      "summary": "循环放进编码器，真的更有用吗？",
       "tag": "AI"
     },
     {
       "id": "n-68747470733a",
-      "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
+      "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/11/513555.html",
-      "date": "2026-11-28",
-      "summary": "这两天转投Gemini的有福了！",
+      "url": "https://www.qbitai.com/2026/12/515539.html",
+      "date": "2026-12-05",
+      "summary": "Anthropic公开历代Claude训练底牌",
       "tag": "大模型"
     },
     {
       "id": "n-68747470733a",
-      "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+      "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/11/513535.html",
-      "date": "2026-11-28",
-      "summary": "国产芯片训千亿大模型，终于有人把施工图纸摊开了",
+      "url": "https://www.qbitai.com/2026/12/515519.html",
+      "date": "2026-12-05",
+      "summary": "1999年，Agent就得有记忆了",
+      "tag": "Agent"
+    },
+    {
+      "id": "n-68747470733a",
+      "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515507.html",
+      "date": "2026-12-05",
+      "summary": "两条技术路线，寻找四维空间的反例",
+      "tag": "AI"
+    },
+    {
+      "id": "n-68747470733a",
+      "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515458.html",
+      "date": "2026-12-05",
+      "summary": "MiniCPM5-15B-A2.5B，了解一下~",
       "tag": "开源"
     },
     {
       "id": "n-68747470733a",
-      "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
+      "title": "最新研究：失眠怕不是缺维D了",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/11/513507.html",
-      "date": "2026-11-28",
-      "summary": "这还只是热身",
+      "url": "https://www.qbitai.com/2026/12/515422.html",
+      "date": "2026-12-05",
+      "summary": "想睡个好觉，原来咱还得关心下维D补的够不够。",
       "tag": "AI"
     },
     {
       "id": "n-68747470733a",
-      "title": "最新：黎曼猜想证明通过独立验证！",
+      "title": "Claude之父：黄仁勋是个贪婪的人",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/11/513484.html",
-      "date": "2026-11-28",
-      "summary": "六种检查全通过",
-      "tag": "AI"
-    },
-    {
-      "id": "n-68747470733a",
-      "title": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/11/513463.html",
-      "date": "2026-11-28",
-      "summary": "为了证明黎曼猜想，他已经准备了十几年",
+      "url": "https://www.qbitai.com/2026/12/515393.html",
+      "date": "2026-12-05",
+      "summary": "CEO顶着面包来开会，员工在Slack上跟他吵架，这就是Anthropic。",
       "tag": "大模型"
     },
     {
       "id": "n-68747470733a",
-      "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
+      "title": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/11/513428.html",
-      "date": "2026-11-28",
-      "summary": "这种大模型现做的即时交互工具，能不能来一波知识付费？",
-      "tag": "大模型"
-    },
-    {
-      "id": "n-68747470733a",
-      "title": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/11/513352.html",
-      "date": "2026-11-27",
-      "summary": "一支团队在真机上验证的成果，可以成为下一支团队继续开发的起点。",
+      "url": "https://www.qbitai.com/2026/12/515122.html",
+      "date": "2026-12-05",
+      "summary": "机器的身体可以被丢进火炉，但本事得留下来。",
       "tag": "AI"
     },
     {
       "id": "n-68747470733a",
-      "title": "全国首批首家！商汤大装置获Token工厂智算能力最高评级",
+      "title": "克雷数学研究所：糟了，当初也妹说这100万难题大奖必须发给人啊",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/11/513346.html",
-      "date": "2026-11-27",
-      "summary": "商汤大装置Token工厂获得中国信通院Token工厂智算能力评估“全栈服务型·领先级”评级认证",
+      "url": "https://www.qbitai.com/2026/12/515109.html",
+      "date": "2026-12-05",
+      "summary": "AI解题就像直接抄答案",
       "tag": "AI"
     },
     {
       "id": "n-68747470733a",
-      "title": "韦东奕再获大奖！攻克近140年数学难题，获两位院士共同提名",
+      "title": "屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/11/513320.html",
-      "date": "2026-11-27",
-      "summary": "淡泊名利，实至名归🎉",
-      "tag": "AI"
-    },
-    {
-      "id": "n-68747470733a",
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "source": "Hugging Face Blog",
-      "url": "https://huggingface.co/blog/video-trainium3",
-      "date": "2026-11-27",
-      "summary": "",
-      "tag": "AI"
-    },
-    {
-      "id": "n-68747470733a",
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "source": "Hugging Face Blog",
-      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "date": "2026-11-26",
-      "summary": "",
+      "url": "https://www.qbitai.com/2026/12/515097.html",
+      "date": "2026-12-05",
+      "summary": "同一块英伟达板子，开源手搓反杀官方TensorRT？",
       "tag": "开源"
+    },
+    {
+      "id": "n-68747470733a",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "date": "2026-12-04",
+      "summary": "",
+      "tag": "大模型"
+    },
+    {
+      "id": "n-68747470733a",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/qwen4",
+      "date": "2026-12-04",
+      "summary": "",
+      "tag": "AI"
     }
   ]
 }
